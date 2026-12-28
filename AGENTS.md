@@ -16,7 +16,7 @@ Este repositorio tiene **100 demonios 3D listos para Three.js**, salidos de anim
 | `CATALOGO.md`, `catalogo.json` | Ficha de los 335 personajes de los dos repositorios: medidas, stats, animaciones, archivos, habilidad y dónde está |
 | `glb/<id>_LOD1.glb` | Modelo Medio, para verlo de cerca |
 | `glb/<id>_LOD2.glb` | Modelo Móvil, para lejos o teléfonos |
-| `glb/<id>_clasico_LOD1.glb` y `_LOD2.glb`, `fotos/<id>_clasico.jpg` | Diseño anterior, más ligero, de los que llevan `clasico` en su ficha |
+| `glb/<id>_clasico_LOD1.glb` y `_LOD2.glb`, `fotos/<id>_clasico.jpg` | Diseño anterior de los 100, más ligero |
 | `enemigos.js`, `efectos.js` | Cargador y partículas |
 | `galeria.html`, `index.html` | Galería 3D y ejemplo completo que funciona |
 
@@ -29,7 +29,7 @@ Mira primero la hoja de fotos y confirma los datos en `catalogo.json`.
 3. **Papeles distintos**: 3 o 4 comunes, 1 a distancia, 1 rápido, 1 tanque, 1 o 2 minijefes y 1 jefe. Rangos de menor a mayor: `Comun`, `Elite`, `Mini-Boss` y `Raid Boss`. Usa `comportamiento`, `stats` y `medidasM`.
 4. **Siluetas distintas**: mezcla cuadrúpedos, aves, reptiles y tamaños. Los que llevan `vuela: true` van siempre por el aire.
 5. **Habilidades distintas**: compara `habilidad.capas` y `alcanceVisualM`.
-6. **Un solo acabado**: los que llevan `blender: true` son los nuevos, con pelo, plumas, cuernos y texturas mucho más trabajados. Si mezclas nuevos y clásicos en un mismo juego, se nota. El anterior se pide con `catalog.load('demonio_lobo', { version: 'clasico' })`.
+6. **Un solo acabado**: los 100 tienen dos diseños. El de serie es el nuevo, con pelo, plumas, cuernos y texturas mucho más trabajados. El anterior, más ligero, se pide con `catalog.load('demonio_lobo', { version: 'clasico' })`. No los mezcles en un mismo juego: se nota.
 7. **Peso**: cada demonio descarga sus dos GLB (`archivos.kb`). Para la primera pantalla, mejor entre 6 y 10.
 
 Explica a la persona qué has elegido y por qué.

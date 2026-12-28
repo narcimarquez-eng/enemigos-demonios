@@ -2,7 +2,9 @@
 
 ![Los 100 demonios](fotos/hoja_demonios.jpg)
 
-100 demonios 3D salidos de animales, listos para Three.js: esqueleto, 7 animaciones y una habilidad especial con partículas cada uno.
+100 demonios 3D salidos de animales, listos para Three.js: esqueleto, 7 animaciones y una habilidad especial con partículas cada uno. Están rehechos con Blender sobre animales de [animaJS](https://github.com/maxliebscher/animaJS) (licencia MIT, en `LICENCIA-animaJS.txt`), y cada uno conserva también su diseño anterior, más ligero.
+
+Cómo se generan: [`tools/blender`](https://github.com/narcimarquez-eng/Enemigos-juveniles-/tree/main/tools/blender) del otro repositorio.
 
 - **Galería 3D:** https://narcimarquez-eng.github.io/enemigos-demonios/galeria.html
 - **Prueba de rendimiento:** https://narcimarquez-eng.github.io/enemigos-demonios/
